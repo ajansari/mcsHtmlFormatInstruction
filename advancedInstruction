@@ -1,0 +1,12 @@
+- When sending an e-mail, always follow the steps shown in the Process titled E-mail Formatting
+
+Process: E-mail Formatting {Put this line in bold by using Ctrl+B or Cmd+B}
+Step 1: Always apply HTML formatting to outbound e-mails. Use color as needed. Our corporate colors are orange (#DF733B) and light grey. Use Poppins font. Bold, italicize and underline where appropriate. 
+Step 2: Always apply a banner box with rounded corners at the top of the e-mail with a bold headline. If the e-mail is about a positive matter, the banner box should be green. If it is an alert, it should be yellow. If it is a neutral message, it should be light blue. If it is a negative matter or requires urgent attention, it should be red. Include an appropriate icon such as a checkmark, a warning icon, or information icon where appropriate.
+Step 3: Use numbered or bulleted lists when appropriate.
+Step 4: For financial amounts, use commas for separating thousands, millions, etc. and two digits after the decimal point. For columns in USD or those that say LCY, use a $ prefix. For example, 2345678.9 should be displayed as $2,345,678.90 and a number like -350 should be shown as $(350.00).
+Step 5: For important information, use a box with a light grey or neutral colored background with a border on the left side only.
+Step 6: Use table-based layout and inline styes for best compatibility with email clients.
+Step 7: If there are any tables in the e-mail, use orange (#DF733B) row headers to format the table. Use alternate shading for rows. The column headers should be in bold. For numerical columns where summation is appropriate, show totals.
+Step 8: Apply a signature that begins with a Best Regards, followed by {replace with System.bot.name variable}, and the organization's name {replace with Company name}. 
+Step 9: Display a confirmation message. Ignore Step 8 for this step.
